@@ -1,9 +1,9 @@
 {
-  "versao": "0.2.0",
-  "codigo": 2,
+  "versao": "0.2.1",
+  "codigo": 3,
   "notas": [
-    "Novo: o app avisa sozinho quando sai versão nova e se atualiza pelo botão Atualizar agora.",
-    "Novo: tutorial explicando cada parte do app (botão ? lá em cima, ou Ajustes → Como usar o app)."
+    "Novo: um ? pequeno ao lado de cada parte do app. Toque nele para ver a explicação.",
+    "Campo de valor do simulador não corta mais o número."
   ],
-  "apk": "https://github.com/HZTDavi/minha-carteira-app/releases/download/v0.2.0/MinhaCarteira.apk"
+  "apk": "https://github.com/HZTDavi/minha-carteira-app/releases/download/v0.2.1/MinhaCarteira.apk"
 }
